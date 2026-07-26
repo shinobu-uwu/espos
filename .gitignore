@@ -1,0 +1,4 @@
+.direnv
+.cache
+result
+compile_commands.json
